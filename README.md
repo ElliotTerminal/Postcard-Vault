@@ -10,7 +10,7 @@
 ### 🌍 WEBSITE VIEW : https://elliotterminal.github.io/Postcard-Vault/
 
 ### ▶︎  Preview :
-![](banners/preview.gif)
+![](assets/preview.gif)
 
 ### √ Description :
 
