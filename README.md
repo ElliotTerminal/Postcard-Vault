@@ -1,35 +1,47 @@
-# Personal Postcard Archive
-This is a static postcard gallery inspired by the games card layout and detail drawer interaction.
-# Contents
-·	index.html — home page and gallery shell
+<h1 align="center">Games WEB PAGE For Gamers</h1>
 
-·	style.css — dark theme styling, card hover behavior, and 3D postcard flip
+<p align="center">
+    <img src="https://img.shields.io/badge/Author-ElliotTerminal-green?style=flat-square">
+    <img src="https://img.shields.io/badge/Written%20In-CSS-purple?style=flat-square">
+    <img src="https://img.shields.io/badge/JAVASCRIPT-yellow?style=flat-square">
+    <img src="https://img.shields.io/badge/HTML-orange?style=flat-square">
+</p>
 
-·	script.js — postcard data and detail rendering
+### 🌍 WEBSITE VIEW : https://elliotterminal.github.io/Postcard-Vault/
 
-·	assets/postcards/ — front and back postcard artwork
-# Local preview
-Open index.html directly in a browser, or run:
-cd /home/soumya/Coding/personal_archive_website
-python3 -m http.server 8000
+### ▶︎  Preview :
+![](banners/preview.gif)
 
-Then visit:
-http://localhost:8000/
+### √ Description :
 
-# Adding a new postcard
-1.	Place the front and back images in assets/postcards/.
-2.	Update the postcards array in script.js.
-3.	Use this structure:
-{
-  id: "postcard-004",
-  title: "Postcard title",
-  recipient: "Recipient name",
-  date: "Month 2026",
-  description: "Short summary.",
-  status: "Delivered",
-  front: "assets/postcards/postcard-004-front.svg",
-  back: "assets/postcards/postcard-004-back.svg"
-}
+This Web Page - Shows number of postcards, in form of 3D cards, sent with receiver's address. Using stylish UI in every details for better visuals and graphics. People can publish such pages in their social media handle to keep their viewers and followers encouraged and aware.
 
-# Privacy note
-Do not publish private addresses, phone numbers, emails, or other sensitive identifiers in public files.
+This Web Page is made as a **P R O J E C T**.
+
+Do not use the source code of this Web Page for ill intention.
+
+### + General Description - 
+
+# Postcards Vault
+
+UI ideas in site: one card per postcard (3D interactive design), hover effect, click opens a card with whatever details admin adds.
+
+##### For cloning this repository open terminal and type -
+
+- ```git clone https://github.com/ElliotTerminal/Postcard-Vault.git```
+
+### Provided:
+ 
+- README.md .
+- main page is [`index.html`](index.html).
+- [`postcard images`](assets/postcards).
+- [`style.css`](style.css)
+- [`script.js`](script.js).
+
+## ! Disclaimer 
+   ***You have your own responsibilities and you are liable to any damage or violation of laws by using the source code of your own project. 
+   The creator is not responsible for any misuse of the codes!***
+
+### This repository is open source to all. Make sure to give credit on your GitHub repository or Social Media before using the source code of the Web Page. Show your support for this Open Source developer.
+
+####  If this source code helped you, please consider sharing and staring this repository. Your stars will motivate me a lot!
