@@ -11,11 +11,11 @@ const postcards = [
   },
   {
     id: "postcard-002",
-    title: "Empty",
-    recipient: "Empty",
-    date: "Empty",
-    description: "Empty.",
-    status: "Empty",
+    title: "Postcard to Smt. Ratna Debnath, AC111 of WB",
+    recipient: "Ratna Debnath",
+    date: "August 2026",
+    description: "Postcard to AC111, WB, Ratna Debnath wishing her get well soon.",
+    status: "POSTED",
     front: "assets/postcards/postcard-002-front.jpg",
     back: "assets/postcards/postcard-002-back.jpg"
   },
